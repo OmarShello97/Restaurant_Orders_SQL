@@ -1,0 +1,49 @@
+# Restaurant Database Management System
+
+A SQL Server database solution for restaurant order management and business intelligence analytics.
+
+## Files
+
+- `00_init_db.sql` - Database schema with tables and structure
+- `01_Restaurant_EDA_and_DA.sql` - Comprehensive data analysis queries
+
+## Quick Start
+
+1. Run `00_init_db.sql` to create the database
+2. Execute `01_Restaurant_EDA_and_DA.sql` for insights
+
+## Features
+
+### Database Tables
+- **menu_items** - Menu catalog with pricing
+- **order_details** - Order tracking and history
+
+### Analytics Included
+- Menu pricing analysis
+- Order patterns and trends
+- Customer behavior insights
+- Revenue analysis
+- Category performance
+- Popular items tracking
+
+## What You Can Analyze
+
+- Most/least popular menu items
+- Revenue by category
+- Order size distribution
+- Peak ordering days
+- Top spending orders
+- Price range analysis
+
+## Requirements
+
+- SQL Server 2016+
+- SSMS or Azure Data Studio
+
+## License
+
+MIT License
+
+---
+
+Star this repo if you find it useful!
